@@ -1,1 +1,491 @@
+<!DOCTYPE html>
+<html lang="en-ca">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>gameboxd | Hollow Knight</title>
 
+    <!--
+  Code copied from: https://feathericons.com
+  Author: Cole Bemis
+  Name: Feather Icons (sun, moon, thumbs-up, book-open, star, message-square, phone, mail)
+  Description: icon shapes saved as .svg files and shown with img tags
+  Date retrieved: December 9, 2026
+  -->
+    <!--
+  Code copied from: https://lucide.dev/icons/bot
+  Author: Lucide Contributors
+  Name: Lucide Icons (bot)
+  Description: robot icon saved as an .svg file and shown with an img tag
+  Date retrieved: December 9, 2026
+  -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+      /* base styles */
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background-color: #ffffff;
+        color: #111111;
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        font-weight: 400;
+      }
+
+      p {
+        margin: 0;
+        line-height: 1.3;
+      }
+
+      /* the center area */
+      .container {
+        width: 1200px;
+        margin: 0 auto;
+      }
+
+      /* link states */
+      a {
+        color: #111111;
+      }
+
+      a:link {
+        text-decoration: none;
+      }
+
+      a:visited {
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: #6b6b6b;
+      }
+
+      a:active {
+        color: #999999;
+      }
+
+      /* grey links */
+      .muted {
+        color: #6b6b6b;
+      }
+
+      .muted:hover {
+        color: #111111;
+      }
+
+      /* header */
+
+      header {
+        position: relative;
+        height: 89px;
+        border-bottom: 1px solid #dddddd;
+      }
+
+      .logo {
+        position: absolute;
+        left: 0;
+        top: 32px;
+        font-size: 1.25em;
+        font-weight: 600;
+        letter-spacing: 0.03em;
+      }
+
+      nav {
+        position: absolute;
+        right: 10px;
+        top: 24px;
+      }
+
+      nav ul {
+        display: inline-block;
+        vertical-align: middle;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      nav li {
+        display: inline-block;
+        margin-left: 11px;
+      }
+
+      nav a {
+        letter-spacing: 0.04em;
+      }
+
+      nav .current {
+        font-weight: 600;
+        border-bottom: 1px solid #111111;
+        padding-bottom: 3px;
+      }
+
+      /* light/dark mode button */
+      .toggle {
+        display: inline-block;
+        vertical-align: middle;
+        width: 40px;
+        height: 40px;
+        margin-left: 32px;
+        border: 1px solid #dddddd;
+        border-radius: 50%;
+      }
+
+      .toggle img {
+        display: block;
+        margin: 9px auto 0;
+      }
+
+      /* small grey labels */
+      .eyebrow {
+        font-size: 0.9375em;
+        letter-spacing: 0.2em;
+        color: #6b6b6b;
+      }
+
+      /* title area */
+      .hero {
+        padding-top: 92px;
+      }
+
+      .hero h1 {
+        margin: 12px 0 26px;
+        font-size: 3.5em;
+        line-height: 1.1;
+      }
+
+      .lead {
+        font-size: 1em;
+        letter-spacing: 0.2em;
+        color: #6b6b6b;
+      }
+
+      /* section title */
+      .section-head {
+        position: relative;
+        margin-bottom: 40px;
+      }
+
+      .section-head h2 {
+        font-size: 1.75em;
+      }
+
+      .see-all {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        font-size: 0.8125em;
+      }
+
+      /* footer */
+
+      footer {
+        margin-top: 100px;
+        padding: 12px 0 60px;
+        border-top: 1px solid #dddddd;
+        text-align: right;
+      }
+
+      footer a {
+        font-size: 0.6875em;
+      }
+
+      /* rating buttons */
+
+      .chip {
+        display: inline-block;
+        width: 100px;
+        height: 50px;
+        margin-right: 8px;
+        border: 1px solid #111111;
+        border-radius: 25px;
+        text-align: center;
+        line-height: 48px;
+        font-size: 1.0625em;
+        letter-spacing: 0.04em;
+      }
+
+      .chip:hover {
+        background-color: #f2f2f2;
+      }
+
+      /* selected button */
+      .chip-on {
+        background-color: #111111;
+        color: #ffffff;
+      }
+
+      .chip-on:hover {
+        background-color: #333333;
+        color: #ffffff;
+      }
+
+      /* like count */
+      .likes {
+        text-align: right;
+        font-size: 0.8125em;
+        color: #6b6b6b;
+      }
+
+      /* round like button */
+      .like-btn {
+        display: inline-block;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        vertical-align: middle;
+      }
+
+      .like-btn img {
+        display: block;
+        margin: 6px auto 0;
+      }
+
+      .like-btn:hover {
+        background-color: #f2f2f2;
+      }
+
+      /* main */
+
+      .back {
+        display: inline-block;
+        margin: 56px 0 50px;
+        font-size: 0.9375em;
+        letter-spacing: 0.04em;
+      }
+
+      /* photo and des */
+      .game {
+        display: grid;
+        grid-template-columns: 360px 620px;
+        gap: 55px;
+      }
+
+      .game-cover {
+        display: block;
+        width: 360px;
+        height: 480px;
+        border-radius: 6px;
+      }
+
+      .dev {
+        margin-top: 2px;
+        font-size: 0.9375em;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #6b6b6b;
+      }
+
+      .game h1 {
+        margin-top: 6px;
+        font-size: 4em;
+        line-height: 1;
+      }
+
+      .avg {
+        font-size: 1.25em;
+      }
+
+      .desc {
+        margin-top: 4px;
+        font-size: 0.9375em;
+        letter-spacing: 0.05em;
+        line-height: 1.2;
+        color: #6b6b6b;
+      }
+
+      /* genre and platform */
+      .facts {
+        display: grid;
+        grid-template-columns: 101px 500px;
+        margin: 16px 0 12px;
+        font-size: 0.9375em;
+        letter-spacing: 0.05em;
+        color: #6b6b6b;
+      }
+
+      .facts strong {
+        font-weight: 600;
+      }
+
+      /* your rating */
+      .rating-box {
+        padding: 20px 30px 30px;
+        border: 1px solid #111111;
+        border-radius: 6px;
+      }
+
+      .your-rating {
+        margin: 0 0 8px 7px;
+        font-size: 1.25em;
+        letter-spacing: 0.04em;
+      }
+
+      .stars {
+        margin-left: 4px;
+        font-size: 1.4em;
+      }
+
+      /* each star is a round button */
+      .star {
+        display: inline-block;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        text-align: center;
+        line-height: 38px;
+        vertical-align: middle;
+      }
+
+      .star:hover {
+        background-color: #f2f2f2;
+      }
+
+      .status .chip {
+        margin-right: 15px;
+      }
+
+      .chip-wide {
+        width: 173px;
+      }
+
+      .review-btn {
+        display: block;
+        height: 70px;
+        margin-top: 19px;
+        border: 1px solid #111111;
+        border-radius: 6px;
+        text-align: center;
+        line-height: 68px;
+        font-size: 1.0625em;
+        letter-spacing: 0.04em;
+      }
+
+      .review-btn:hover {
+        background-color: #f2f2f2;
+      }
+
+      /* review list */
+      .game-reviews {
+        margin-top: 84px;
+      }
+
+      .comment {
+        display: grid;
+        grid-template-columns: 80px 1020px 100px;
+        padding: 28px 0 30px;
+        border-top: 1px solid #dddddd;
+      }
+
+      .avatar {
+        width: 48px;
+        height: 48px;
+        margin-left: 10px;
+        border-radius: 50%;
+        background-color: #d9d9d9;
+      }
+
+      .user {
+        margin-top: 2px;
+        font-size: 0.875em;
+        color: #6b6b6b;
+      }
+
+      .text {
+        margin-top: 6px;
+        font-size: 0.875em;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+
+      <header>
+        <a class="logo" href="home_page.html">gameboxd</a>
+        <nav>
+          <ul>
+            <li><a href="home_page.html">home</a></li>
+            <li><a class="current" href="search_page.html">search</a></li>
+            <li><a href="profile_page.html">profile</a></li>
+            <li><a href="about_page.html">about</a></li>
+          </ul>
+          <a class="toggle" href="#"><img src="icon-sun.svg" width="20" height="20" alt="switch to dark mode"></a>
+        </nav>
+      </header>
+
+      <main>
+
+        <a class="back" href="search_page.html">&larr; back to search</a>
+
+        <section class="game">
+          <img class="game-cover" src="hollowknight.png" width="360" height="480" alt="Hollow Knight cover art">
+
+          <div>
+            <p class="dev">Team Cherry · 2017</p>
+            <h1>Hollow Knight</h1>
+            <p class="avg">★4.4</p>
+            <p class="desc">Forge your own path in Hollow Knight! An epic action adventure through a vast ruined kingdom of insects and heroes. Explore twisting caverns, battle tainted creatures and befriend bizarre bugs, all in a classic, hand-drawn 2D style.</p>
+
+            <div class="facts">
+              <p>genre<br><strong>indie</strong></p>
+              <p>platforms<br><strong>pc, mac, switch, playstation, xbox</strong></p>
+            </div>
+
+            <div class="rating-box">
+              <p class="your-rating">your rating
+                <span class="stars">
+                  <a class="star" href="#">☆</a>
+                  <a class="star" href="#">☆</a>
+                  <a class="star" href="#">☆</a>
+                  <a class="star" href="#">☆</a>
+                  <a class="star" href="#">☆</a>
+                </span>
+              </p>
+              <div class="status">
+                <a class="chip chip-on" href="#">played</a>
+                <a class="chip" href="#">playing</a>
+                <a class="chip chip-wide" href="#">want to play</a>
+              </div>
+              <a class="review-btn" href="#">write a review</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="game-reviews">
+          <div class="section-head">
+            <h2>reviews</h2>
+            <a class="see-all muted" href="#">see all</a>
+          </div>
+
+          <div class="comment">
+            <div class="avatar"></div>
+            <div>
+              <p class="user">@prof228 · ★ 5</p>
+              <p class="text">hiiiiiiiiii</p>
+            </div>
+            <p class="likes">1 <a class="like-btn" href="#"><img src="icon-thumbs-up.svg" width="22" height="22" alt="like this review"></a></p>
+          </div>
+        </section>
+
+      </main>
+
+      <footer>
+        <a class="muted" href="mailto:a3soh@uwaterloo.ca">a3soh@uwaterloo.ca</a>
+      </footer>
+
+    </div>
+  </body>
+</html>
