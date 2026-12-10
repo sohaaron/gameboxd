@@ -1,16 +1,40 @@
 <!DOCTYPE html>
 <html lang="en-ca">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>gameboxd | search</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>gameboxd | search</title>
 
-</head>
-<body>
-  
-</body>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  </head>
+  <body>
+
+    <div class="container">
+
+      <header>
+        <a class="logo" href="index.html">gameboxd</a>
+        <nav>
+          <ul>
+            <li><a href="index.html">home</a></li>
+            <li><a class="current" href="search.html">search</a></li>
+            <li><a href="profile.html">profile</a></li>
+            <li><a href="about.html">about</a></li>
+          </ul>
+          <a class="toggle" href="#"><img src="icon-sun.svg" width="20" height="20" alt="switch to dark mode"></a>
+        </nav>
+      </header>
+
+      <main>
+
+        <section class="hero">
+          <p class="eyebrow">search</p>
+          <h1>find a game</h1>
+          <label class="eyebrow" for="search">game title</label>
+          <input type="text" id="search" name="search" placeholder="search by title or developer">
+        </section>
+
+  </body>
 </html>
