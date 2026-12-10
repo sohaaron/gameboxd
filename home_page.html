@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>gameboxd | home</title>
+  <!-- I used AI to integrate icons into the website and to make some of the mouse hover effects -->
   
   <!--
   Code copied from: https://feathericons.com
@@ -198,10 +199,6 @@
       text-align: right;
     }
 
-    footer a {
-      font-size: 0.6875em;
-    }
-
     /* game cover photoes */
 
     .cards {
@@ -215,6 +212,13 @@
       width: 100%;
       height: 294px;
       border-radius: 6px;
+    }
+
+    /* game cover hover (help by AI) */
+    .card img:hover {
+      position: relative;
+      top: -6px;
+      border: 2px solid #111111;
     }
 
     .card h3 {
@@ -235,9 +239,22 @@
       color: #6b6b6b;
     }
 
-    .likes img {
-      vertical-align: bottom;
-      margin-left: 2px;
+    /* like button hover */
+    .like-btn {
+      display: inline-block;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      vertical-align: middle;
+    }
+
+    .like-btn img {
+      display: block;
+      margin: 6px auto 0;
+    }
+
+    .like-btn:hover {
+      background-color: #f2f2f2;
     }
 
     /* home page */
@@ -340,7 +357,7 @@
             <p class="user">@gbdalover</p>
             <p class="text">Thanks to this game I turned in my final project late!!! It's too addictive!</p>
           </div>
-          <p class="likes">1278 <img src="icon-thumbs-up.svg" width="22" height="22" alt="likes"></p>
+          <p class="likes">1278 <a class="like-btn" href="#"><img src="icon-thumbs-up.svg" width="22" height="22" alt="like this review"></a></p>
         </div>
 
         <div class="review">
@@ -350,7 +367,7 @@
             <p class="user">@gbdahater</p>
             <p class="text">Screw this game! The new update just messed up all my mods!</p>
           </div>
-          <p class="likes">834 <img src="icon-thumbs-up.svg" width="22" height="22" alt="likes"></p>
+          <p class="likes">834 <a class="like-btn" href="#"><img src="icon-thumbs-up.svg" width="22" height="22" alt="like this review"></a></p>
         </div>
 
         <div class="review">
@@ -360,7 +377,7 @@
             <p class="user">@mathmajor</p>
             <p class="text">George R.R. Martin please finish your books instead of working on masterpieces like these</p>
           </div>
-          <p class="likes">753 <img src="icon-thumbs-up.svg" width="22" height="22" alt="likes"></p>
+          <p class="likes">753 <a class="like-btn" href="#"><img src="icon-thumbs-up.svg" width="22" height="22" alt="like this review"></a></p>
         </div>
 
         <div class="review">
@@ -370,7 +387,7 @@
             <p class="user">@cs_hater</p>
             <p class="text">Genuinely the greatest OST I've ever heard in a video game, helped me cope with the fact that I am a CS student</p>
           </div>
-          <p class="likes">741 <img src="icon-thumbs-up.svg" width="22" height="22" alt="likes"></p>
+          <p class="likes">741 <a class="like-btn" href="#"><img src="icon-thumbs-up.svg" width="22" height="22" alt="like this review"></a></p>
         </div>
 
         <div class="review">
@@ -380,14 +397,13 @@
             <p class="user">@artslover</p>
             <p class="text">horse.</p>
           </div>
-          <p class="likes">689 <img src="icon-thumbs-up.svg" width="22" height="22" alt="likes"></p>
+          <p class="likes">689 <a class="like-btn" href="#"><img src="icon-thumbs-up.svg" width="22" height="22" alt="like this review"></a></p>
         </div>
       </section>
 
     </main>
 
     <footer>
-      <a class="muted" href="mailto:a3soh@uwaterloo.ca">a3soh@uwaterloo.ca</a>
     </footer>
 
   </div>

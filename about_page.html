@@ -1,1 +1,358 @@
+<!DOCTYPE html>
+<html lang="en-ca">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>gameboxd | about</title>
+    <!-- I used AI to integrate icons into the website and to make some of the mouse hover effects -->
+    
+    <!-- 
+    Code copied from: https://feathericons.com
+    Author: Cole Bemis
+    Name: Feather Icons (sun, moon, thumbs-up, book-open, star, message-square, phone, mail)
+    Description: icon shapes saved as .svg files and shown with img tags
+    Date retrieved: December 9, 2026
+    -->
+    
+    <!-- 
+    Code copied from: https://lucide.dev/icons/bot
+    Author: Lucide Contributors
+    Name: Lucide Icons (bot)
+    Description: robot icon saved as an .svg file and shown with an img tag
+    Date retrieved: December 9, 2026
+    -->
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+      /* base styles */
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background-color: #ffffff;
+        color: #111111;
+        font-family: "Inter", sans-serif;
+        font-size: 16px;
+      }
+
+      h1,
+      h2,
+      h3 {
+        margin: 0;
+        font-weight: 400;
+      }
+
+      p {
+        margin: 0;
+        line-height: 1.3;
+      }
+
+      /* the center area */
+      .container {
+        width: 1200px;
+        margin: 0 auto;
+      }
+
+      /* link states */
+      a {
+        color: #111111;
+      }
+
+      a:link {
+        text-decoration: none;
+      }
+
+      a:visited {
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: #6b6b6b;
+      }
+
+      a:active {
+        color: #999999;
+      }
+
+      /* grey links */
+      .muted {
+        color: #6b6b6b;
+      }
+
+      .muted:hover {
+        color: #111111;
+      }
+
+      /* header */
+
+      header {
+        position: relative;
+        height: 89px;
+        border-bottom: 1px solid #dddddd;
+      }
+
+      .logo {
+        position: absolute;
+        left: 0;
+        top: 32px;
+        font-size: 1.25em;
+        font-weight: 600;
+        letter-spacing: 0.03em;
+      }
+
+      nav {
+        position: absolute;
+        right: 10px;
+        top: 24px;
+      }
+
+      nav ul {
+        display: inline-block;
+        vertical-align: middle;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      nav li {
+        display: inline-block;
+        margin-left: 11px;
+      }
+
+      nav a {
+        letter-spacing: 0.04em;
+      }
+
+      nav .current {
+        font-weight: 600;
+        border-bottom: 1px solid #111111;
+        padding-bottom: 3px;
+      }
+
+      /* light/dark mode button */
+      .toggle {
+        display: inline-block;
+        vertical-align: middle;
+        width: 40px;
+        height: 40px;
+        margin-left: 32px;
+        border: 1px solid #dddddd;
+        border-radius: 50%;
+      }
+
+      .toggle img {
+        display: block;
+        margin: 9px auto 0;
+      }
+
+      /* small grey labels */
+      .eyebrow {
+        font-size: 0.9375em;
+        letter-spacing: 0.2em;
+        color: #6b6b6b;
+      }
+
+      /* title area */
+      .hero {
+        padding-top: 92px;
+      }
+
+      .hero h1 {
+        margin: 12px 0 26px;
+        font-size: 3.5em;
+        line-height: 1.1;
+      }
+
+      .lead {
+        font-size: 1em;
+        letter-spacing: 0.2em;
+        color: #6b6b6b;
+      }
+
+      /* section title */
+      .section-head {
+        position: relative;
+        margin-bottom: 40px;
+      }
+
+      .section-head h2 {
+        font-size: 1.75em;
+      }
+
+      .see-all {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        font-size: 0.8125em;
+      }
+
+      /* footer */
+
+      footer {
+        margin-top: 100px;
+        padding: 12px 0 60px;
+        border-top: 1px solid #dddddd;
+        text-align: right;
+      }
+
+      /* about page */
+
+      .about-hero h1 {
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+
+      .about-hero .lead {
+        width: 850px;
+        font-size: 0.9375em;
+        line-height: 1.2;
+      }
+
+      .features {
+        margin-top: 70px;
+      }
+
+      .features h2,
+      .contact h2 {
+        font-size: 1.75em;
+      }
+
+      /* what u can do here */
+      .feature-grid {
+        display: grid;
+        grid-template-columns: 447px 447px 306px;
+        margin-top: 26px;
+        padding-bottom: 42px;
+        border-bottom: 1px solid #dddddd;
+      }
+
+      .feature h3,
+      .feature p,
+      .contact p {
+        font-size: 0.9375em;
+        letter-spacing: 0.2em;
+        color: #6b6b6b;
+      }
+
+      .feature h3 {
+        margin-bottom: 10px;
+      }
+
+      .feature p {
+        width: 300px;
+        line-height: 1.2;
+      }
+
+      /* icons */
+      .icon {
+        vertical-align: middle;
+        margin-right: 4px;
+      }
+
+      .contact {
+        padding-top: 46px;
+      }
+
+      .contact p {
+        width: 350px;
+        margin-top: 10px;
+        line-height: 1.2;
+      }
+
+      /* email and github */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 349px 349px;
+        margin-top: 56px;
+      }
+
+      .contact h3 {
+        font-size: 0.9375em;
+        font-weight: 600;
+        letter-spacing: 0.2em;
+      }
+
+      .contact-link {
+        display: inline-block;
+        margin-top: 10px;
+        font-size: 1.375em;
+        letter-spacing: 0.15em;
+      }
+
+      .github {
+        border-bottom: 1px solid #6b6b6b;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+
+      <header>
+        <a class="logo" href="home_page.html">gameboxd</a>
+        <nav>
+          <ul>
+            <li><a href="home_page.html">home</a></li>
+            <li><a href="search_page.html">search</a></li>
+            <li><a href="profile_page.html">profile</a></li>
+            <li><a class="current" href="about_page.html">about</a></li>
+          </ul>
+          <a class="toggle" href="#"><img src="icon-sun.svg" width="20" height="20" alt="switch to dark mode"></a>
+        </nav>
+      </header>
+
+      <main>
+
+        <section class="hero about-hero">
+          <p class="eyebrow">about</p>
+          <h1>a place to keep track of the games you play</h1>
+          <p class="lead">this site is a prototype. it's still under development.</p>
+        </section>
+
+        <section class="features">
+          <h2>what you can do here</h2>
+          <div class="feature-grid">
+            <div class="feature">
+              <h3><img class="icon" src="icon-book.svg" width="24" height="24" alt="book icon">log</h3>
+              <p>keep a running list of every game you've played, are playing, or want to play.</p>
+            </div>
+            <div class="feature">
+              <h3><img class="icon" src="icon-star.svg" width="24" height="24" alt="star icon">rate</h3>
+              <p>give each game a star rating, from a one star to a five.</p>
+            </div>
+            <div class="feature">
+              <h3><img class="icon" src="icon-message.svg" width="24" height="24" alt="speech bubble icon">review</h3>
+              <p>write a review, and see what other people's reviews too.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact">
+          <h2><img class="icon" src="icon-phone.svg" width="24" height="24" alt="phone icon">contact me</h2>
+          <p>have a suggestion or found a bug? contact me.</p>
+
+          <div class="contact-grid">
+            <div>
+              <h3><img class="icon" src="icon-mail.svg" width="24" height="24" alt="envelope icon">email</h3>
+              <a class="contact-link muted" href="mailto:a3soh@uwaterloo.ca">a3soh@uwaterloo.ca</a>
+            </div>
+            <div>
+              <h3><img class="icon" src="icon-bot.svg" width="24" height="24" alt="robot icon">elsewhere</h3>
+              <a class="contact-link muted github" href="https://github.com/sohaaron">GitHub</a>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <footer>
+      </footer>
+
+    </div>
+  </body>
+</html>
